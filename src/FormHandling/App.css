@@ -1,0 +1,61 @@
+.App {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+form {
+   display: block;      /* Make form take full width */
+  max-width: 400px;    /* Optional: restrict form width */
+  margin: 0 auto;      /* Center the form */
+  text-align: left;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+div {
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+}
+
+.success {
+  margin: 20px auto 0 auto;  /* top margin, center horizontally */
+  color: green;
+  font-weight: bold;
+  border: 1px solid green;
+  padding: 10px;
+  border-radius: 5px;
+  max-width: 400px;          /* optional, same as form */
+  text-align: left;
+}

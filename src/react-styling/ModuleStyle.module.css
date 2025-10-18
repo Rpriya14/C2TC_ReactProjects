@@ -1,0 +1,9 @@
+.moduleText {
+  background-color: violet;
+  color: white;
+  text-decoration: underline solid yellow;
+  width: 100%;
+  padding: 10px;
+  font-weight: bold;
+  text-align: center;
+}
